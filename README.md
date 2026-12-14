@@ -1,6 +1,6 @@
 # Boost-X Daily — 13 Dec 2026 edition
 
-![make.fun](https://img.shields.io/badge/make.fun-boost--x--daily--20261213--2000-blue)
+![make.fun](https://make.fun/badge/boost-x-daily-20261213-2000.svg)
 ![Node 22](https://img.shields.io/badge/node-22-green)
 ![License MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
