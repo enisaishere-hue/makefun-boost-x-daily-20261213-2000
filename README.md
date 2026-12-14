@@ -1,8 +1,8 @@
 # Boost-X Daily — 13 Dec 2026 edition
 
-![make.fun](https://make.fun/badge/boost-x-daily-20261213-2000.svg)
-![Node 22](https://img.shields.io/badge/node-22-green)
-![License MIT](https://img.shields.io/badge/license-MIT-lightgrey)
+[![make.fun · boost-x-daily-20261213-2000](https://make.fun/badge/boost-x-daily-20261213-2000.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261213-2000/enisaishere-hue/makefun-boost-x-daily-20261213-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261213-2000/enisaishere-hue/makefun-boost-x-daily-20261213-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261213-2000)
 
 Entry carrier for make.fun's daily boost bounty, edition `boost-x-daily-20261213-2000`
 (opened 13 Dec 2026 20:00 UTC, closes 14 Dec 2026 20:00 UTC; top 50 share $100).
